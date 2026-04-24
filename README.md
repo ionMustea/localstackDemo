@@ -1,2 +1,2 @@
 # localstackDemo
-localstack
+first localstack project
